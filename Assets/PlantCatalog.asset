@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ca79eefbf889f5479c584d818c6fdf0, type: 3}
+  m_Name: PlantCatalog
+  m_EditorClassIdentifier: 
+  plants:
+  - {fileID: 11400000, guid: 9865694e47e8f3645863ea8f7d857ede, type: 2}
+  - {fileID: 11400000, guid: d7e4e012a8e31df4c9c1a034e4f200d0, type: 2}
+  - {fileID: 11400000, guid: a9b42f85730aef84a9c0985535fb45d3, type: 2}
